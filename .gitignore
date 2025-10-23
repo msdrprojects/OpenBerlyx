@@ -1,0 +1,37 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.elf
+*.iso
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Compiled binaries
+berlyxinstaller
+berlyxpkg
+berlyxtinyc
+berlyxshell
+ls
+cat
+echo
+cp
+grep
+wc
+
+# Dependencies
+limine/
